@@ -26,7 +26,7 @@ Publications
 **2025**
 
 - **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond**  
-  Junteng Liu\*, Yuanxiang Fan\*, Zhuo Jiang\*, Han Ding\*, Yongyi Hu\*, Chi Zhang\*, Yiqi Shi\*, Shitong Weng\*, Aili Chen\*, Shiqi Chen\*, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. *arXiv*, 2025. (First author)
+  Junteng Liu, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. *arXiv*, 2025. (First author)
 
 - **On the Perception Bottleneck of VLMs for Chart Understanding**  
   Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He. *arXiv*, 2025. (First author)
